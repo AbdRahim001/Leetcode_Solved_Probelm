@@ -4,9 +4,9 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        long long int low = 1, high = n, mid;
+        int low = 1, high = n;
         while (low < high) {
-            mid = low + (high - low) / 2;
+            int mid = low + (high - low) / 2;
             if (isBadVersion(mid)) {
                 high = mid;
             } else {
